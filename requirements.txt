@@ -1,0 +1,6 @@
+PySide6>=6.9
+psutil>=6.0
+pywin32>=306
+# apenas para gerar o .ico e empacotar
+pillow>=10.0
+pyinstaller>=6.6
